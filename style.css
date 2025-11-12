@@ -1,0 +1,107 @@
+body{
+    width: 100%;
+    margin: 0;
+
+    background-color: #000;
+    color: #fff;
+
+    font-family: "Sen", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+*
+*:before,
+*:after{box-sizing: border-box;} 
+
+h1, h2, h3, h4, h5, h6{
+    margin: 0;
+}
+
+/*-------------------------------Header--------------------------------*/
+header{
+    width: 100%;
+    height: 88px;
+    position: relative;
+}
+
+.container_header{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 3%;
+    left: 3%;
+}
+
+.navigation{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navigation a{
+    display: inline-block;
+    height: 88px;
+    line-height: 88px;
+    width: 110px;
+
+    text-align: center;
+    text-decoration: none;
+    color: white;
+
+    transition: background 10ms linear;
+}
+
+.navigation a:hover{
+    background-color: #5221E6;
+}
+
+/*-------------------------------Main--------------------------------*/
+.Hero{
+    display: grid;
+    grid-template-rows: 20% 1fr 368px 1fr 20%;
+    grid-template-columns: auto repeat(2, 75px) auto;
+}
+
+.Hero img{
+    grid-row: 2 / 5;
+    grid-column: 1 / span 3;
+
+    order: 1;
+}
+
+.Hero_block{
+    background-color: #181823;
+
+    grid-row: 1 / span 5;
+    grid-column: 2 / span 3;
+}
+
+.Hero_text{
+    grid-row: 3 / span 3;
+    grid-column: 3 / span 2;
+
+    order: 2;
+}
+
+.Hero_text h1{
+    font-size: 60px;
+    font-weight: 700;
+
+    line-height: 90px;
+    margin-bottom: 32px;
+}
+
+.Hero_text p{
+    font-size: 14px;
+}
+
+h1 span{
+    opacity: 0.5;
+}
