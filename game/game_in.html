@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Найди пару!</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="game_in.css">
+    </head>
+    <body>
+        <header></header>
+        <hr size="30px" color="#000" width="100%" class="hr1"></hr>
+        <main>
+            <div class="container" id="players">
+                <button type="button" onclick="getPlayers()">Один</button>
+                <button type="button" onclick="viewDiv()">С другом</button>
+                <div class="frend" id="frend">
+                    <input type="email" name="" id="input_email" placeholder="Почта соперника">
+                    <button type="submit" id="game" onclick="getPlayers()">Далее</button>
+                </div>
+                <div class="info" id="info">
+                    <p>За открытие двух одинаковых картинок игроку назначается 1 балл. Ходить нужно по очереди. Игрок, который должен сделать ход, подсвечивается. Победителем считается тот, кто наберет больше баллов. В случае ничьи балл за победу не начисляется.</p>
+                    <p>Хорошей игры!</p>
+                </div>
+            </div>
+
+            <div class="container" id="carts">
+                <button type="button">4X4</button>
+                <button type="button">6X6</button>
+            </div>
+        </main>
+        <hr size="30px" color="#000" width="100%" class="hr2"></hr>
+        <footer>
+            <a href="game_account.html">Назад</a>
+        </footer>
+
+        <script src="game_in.js"></script>
+    </body>
+</html>

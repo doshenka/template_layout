@@ -1,0 +1,79 @@
+/* Цвета */
+:root {
+    --color-bg: #f59676;
+    --color-form-bg: #514141;
+    --color-btn: #ffbd31;
+    --color-btn-hover: #ffd166;
+    --color-btn-active: #95f575;
+    --color-text: #fff;
+  }
+  
+  /* Глобальные стили */
+  body {
+    margin: 0;
+    font-family: "Public Sans", sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+  
+  .bg-light-orange {
+    background-color: var(--color-bg) !important;
+  }
+  
+  /* Декоративные линии */
+  .decor-line-top,
+  .decor-line-bottom {
+    height: 30px;
+    background-color: #000;
+    width: 100%;
+  }
+  
+  /* Кнопки */
+  .btn-play,
+  .btn-logout {
+    height: 60px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    border-radius: 20px;
+    border: 3px solid var(--color-text);
+    transition: all 0.15s ease;
+  }
+  
+  .btn-play {
+    background-color: var(--color-btn);
+    color: var(--color-text);
+  }
+  
+  .btn-play:hover {
+    background-color: var(--color-btn-hover);
+  }
+  
+  .btn-play:active {
+    background-color: var(--color-btn-active) !important;
+  }
+  
+  .btn-logout {
+    background-color: transparent;
+    color: var(--color-text);
+  }
+  
+  .btn-logout:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+  }
+  
+  /* Адаптивность */
+  @media (max-width: 576px) {
+    .btn-play,
+    .btn-logout {
+      height: 55px;
+      font-size: 1.3rem;
+    }
+  
+    h1.display-4 {
+      font-size: 2.5rem !important;
+    }
+  
+    #winsText {
+      font-size: 2rem !important;
+    }
+  }

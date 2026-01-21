@@ -1,0 +1,138 @@
+body{
+    margin: 0;
+    background-color: #F59676;
+
+    font-family: "Public Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+
+    display: grid;
+    grid-template-rows: 50px 30px auto 30px 50px;
+    grid-template-columns: 100%;
+}
+
+.hr1{
+    grid-row: 2 / span 1;
+    grid-column: 1 / span 1;
+    margin: 0;
+}
+
+.hr2{
+    grid-row: 4 / span 1;
+    grid-column: 1 / span 1;
+    margin: 0;
+}
+
+header{
+    width: 100%;
+    margin: 0;
+
+    grid-row: 1 / span 1;
+    grid-column: 1 / span 1;
+}
+
+main{
+    background-color: #514141;
+    margin: 0;
+    width: 100%;
+
+    grid-row: 3 / span 1;
+    grid-column: 1 / span 1;
+}
+
+h1{
+    color: #fff;
+    font-size: 64px;
+    text-align: center;
+
+    margin: 20px 0 0 0;
+}
+
+input{
+    width: 400px;
+    height: 40px;
+    color: #000;
+    border-radius: 20px;
+    background-color: #fff;
+    font-size: 24px;
+    font-weight: 100;
+    padding-left: 15px;
+    border: 0px;
+}
+
+.inputs{
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: space-between;
+
+    height: 220px;
+
+    margin: 2% 0 2%;
+}
+
+.btn{
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    background-color: #FFBD31;
+    width: 350px;
+    height: 80px;
+    color: #fff;
+    font-size: 28px;
+    font-family: "Public Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    text-align: center;
+    border: 5px solid #fff;
+    border-radius: 20px;
+
+    margin: 0;
+    transition: background-color 0.1s linear;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+button:active{
+    background-color: #95f575;
+}
+
+footer{
+    width: 100%;
+    margin: 0;
+
+    grid-row: 5 / span 1;
+    grid-column: 1 / span 1;
+
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    text-align: center;
+    vertical-align: center;
+
+    margin: 0 20px 0 0;
+    transition: color, text-decoration 0.1s linear;
+}
+
+a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+a:active{
+    color: #95f575;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Найди пару!</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="game_over.css">
+    </head>
+    <body>
+        <header></header>
+
+        <hr size="30px" color="#000" width="100%" class="hr1"></hr>
+
+        <main>
+            <div class="container" id="over">
+                <h1>Игра окончена!</h1>
+                <div class="info">
+                    <p class="text">Игрок Name1: 0</p>
+                    <p class="text">Игрок Name2: 0</p>
+                </div>
+                <button class="btn_play" onclick="getComplexity()">Реванш</button>
+            </div>
+
+            <div class="container" id="carts">
+                <button type="button">4X4</button>
+                <button type="button">6X6</button>
+            </div>
+        </main>
+
+        <hr size="30px" color="#000" width="100%" class="hr2"></hr>
+
+        <footer>
+            <a href="game_account.html">На главную</a>
+            <a href="index.html">Выход</a>
+        </footer>
+
+        <script src="game_over.js"></script>
+    </body>
+</html>
